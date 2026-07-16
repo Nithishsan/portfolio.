@@ -1,4 +1,5 @@
 # portfolio.
 
 # My Portfolio  
-Visit my portfolio here: [https://serious-root-585264-7ff96115f.framer.app](https://serious-root-585264-7ff96115f.framer.app)
+Visit my portfolio here: https://6a1a851ac6565a81a7418825--beautiful-salamander-3ee0b9.netlify.app/
+
